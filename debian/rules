@@ -4,7 +4,7 @@
 #export DH_VERBOSE=1
 
 include /usr/share/dpkg/pkg-info.mk
-MYVERSION := $(shell echo '$(DEB_VERSION)' | sed -e 's/\+.*//;s/ubuntu.*$$//;s/build.*$$//')
+MYVERSION := $(shell echo '$(DEB_VERSION)' | sed -e 's/\+.*//;s/ubuntu.*$$//;s/build.*$$//;s/deepin.*$$//')
 PRGVERSION := $(shell sed -En '/^#define VERSION "(.*)"/ s//\1/p' hostname.c)
 
 export DEB_BUILD_MAINT_OPTIONS=hardening=+all
