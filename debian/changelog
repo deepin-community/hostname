@@ -1,3 +1,9 @@
+hostname (3.25deepin1) unstable; urgency=medium
+
+  * Rebuild packages
+
+ -- lichenggang <lichenggang@uniontech.com>  Thu, 06 Aug 2026 15:41:56 +0800
+
 hostname (3.25) unstable; urgency=medium
 
   * Removed old rule that moved file from /usr/bin to /bin. (Closes: #1056978)
